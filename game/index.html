@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable bot duels</title>
+<style>
+:root{--bg:#0d1220;--panel:#161e33;--panel2:#1d2947;--ink:#eef2ff;--mut:#93a4c8;--acc:#ffb020;--acc2:#2dd4bf;--bad:#fb7185}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,Segoe UI,Roboto,sans-serif}
+header{display:flex;gap:16px;align-items:center;padding:14px 22px;background:linear-gradient(90deg,#131c36,#1b2a52)}
+h1{font-size:30px;margin:0;letter-spacing:.5px}h1 span{color:var(--acc)}
+.tag{color:var(--mut)}nav{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}
+button,select,input{background:var(--panel2);color:var(--ink);border:1px solid #33477a;border-radius:9px;padding:8px 13px;font-size:15px;cursor:pointer}
+button.on{background:var(--acc);color:#1a1200;border-color:var(--acc);font-weight:700}
+main{padding:18px 22px;max-width:1280px;margin:auto}
+.card{background:var(--panel);border:1px solid #26355e;border-radius:16px;padding:18px;margin-bottom:16px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.seedbox{font-size:26px;font-weight:800;background:#0a0f1e;border:1px dashed var(--acc);border-radius:12px;padding:8px 16px}
+.seedbox b{color:var(--acc)} .hash{color:var(--acc2);font-family:ui-monospace,monospace}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch;margin:14px 0}
+.bot{background:var(--panel2);border-radius:14px;padding:16px;text-align:center}
+.bot.win{outline:3px solid var(--acc2)} .bot h2{margin:0 0 4px;font-size:26px}
+.big{font-size:44px;font-weight:900}.mut{color:var(--mut)} .bid{font-size:34px;font-weight:800;color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:7px 9px;text-align:right;border-bottom:1px solid #26355e}
+th{color:var(--mut)}td:first-child,th:first-child{text-align:left}
+tr.cur{background:#24335c} .pill{background:#0a0f1e;border-radius:999px;padding:3px 10px}
+pre{background:#0a0f1e;border-radius:12px;padding:14px;overflow:auto}
+textarea{width:100%;height:130px;background:#0a0f1e;color:var(--ink);border:1px solid #33477a;border-radius:10px}
+.progress{height:10px;background:#0a0f1e;border-radius:99px;overflow:hidden}.progress i{display:block;height:100%;background:var(--acc)}
+</style></head><body>
+<header><h1>Bot<span>Arena</span></h1><div class="tag">Sealed-bid delivery duels · 30 orders · seats swapped · seat A wins ties</div>
+<nav id="tabs"></nav></header>
+<main id="app"></main>
+<script type="module" src="./src/app.js"></script>
+</body></html>
